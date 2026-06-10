@@ -9,6 +9,7 @@ body{
 
 #cimkep{
   float:left;  
+  max-height: 150px;
 }
 
 h1{
